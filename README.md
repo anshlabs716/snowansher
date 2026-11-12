@@ -19,7 +19,7 @@
 
 ## How to play
 
-There are two ways to run SnowAnsher. Pick whichever you prefer.
+There are three ways to play SnowAnsher. Pick whichever you prefer.
 
 ### Option A — No server needed (easiest)
 
@@ -42,6 +42,13 @@ cd snowansher
 python3 -m http.server -d .
 ```
 Then open the link which python is serving on 👉️ [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
+
+### Option C — Play online (no install)
+
+The game is also hosted on GitHub Pages — no clone, no server, just open the
+link and ride:
+
+👉️ [https://anshlabs716.github.io/snowansher/](https://anshlabs716.github.io/snowansher/)
 
 > 💡 **Port already in use?** An older server is still running. Kill it with
 > `fuser -k 8000/tcp` (or `lsof -ti:8000 | xargs kill`) and try again.
