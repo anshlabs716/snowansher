@@ -1,3 +1,0 @@
-# Graphics Settings
-
-Graphics options.
